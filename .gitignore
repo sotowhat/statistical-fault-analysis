@@ -1,0 +1,43 @@
+# --- Pythonのシステムファイル（必須） ---
+# Pythonが実行時に作成するキャッシュファイル（ゴミ）を除外
+__pycache__/
+*.pyc
+
+# --- データファイル（重要） ---
+# あなたの研究用データや入力ファイルを除外
+# これを書かないと、ds1.datなどがすべて公開されてしまいます
+*.csv
+*.dat
+*.xlsx
+
+# --- 出力結果・ログファイル ---
+# コードの実行結果として出力されるテキストファイルを除外
+# output_log = ... .result_list.txt などの出力に対応
+*.txt
+*.log
+
+# --- 画像ファイル ---
+# 生成されたグラフ画像を基本的には除外
+*.png
+*.jpg
+
+# --- OSのシステムファイル ---
+# MacのFinderが勝手に作るファイルなど
+.DS_Store
+Thumbs.db
+
+# --- Jupyter Notebookのチェックポイントを除外 (追加) ---
+.ipynb_checkpoints/
+create_brocks_0811.ipynb
+create_brocks_0929.ipynb
+create_brocks_1011.ipynb
+create_brocks_1016.ipynb
+create_brocks_1112.ipynb
+create_brocks_1206.ipynb
+
+fault_plot.ipynb
+
+# --- 例外設定（ポートフォリオ用） ---
+# README.md（説明書）に貼るための「見本画像」だけはアップロードしたい場合
+# 先頭に ! をつけると「無視しない（アップロードする）」という意味になります
+!demo.png
